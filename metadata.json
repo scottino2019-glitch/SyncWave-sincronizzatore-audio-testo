@@ -1,0 +1,6 @@
+{
+  "name": "SyncWave — Sincronizzatore Audio e Testo",
+  "description": "Sincronizzazione automatica senza AI tra file MP3 e trascrizioni in cinese, coreano e altre lingue tramite analisi delle pause e calcolo sillabico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
